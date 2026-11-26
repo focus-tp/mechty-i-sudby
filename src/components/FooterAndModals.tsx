@@ -11,7 +11,7 @@ export function Footer() {
   if (compact) return (
     <footer className="compact-footer">
       <Link to="/" aria-label="Мечты и судьбы — на главную"><img src={asset('/logo.png')} alt="Мечты и судьбы" width="160" /></Link>
-      <div className="compact-footer__contacts"><a href="tel:+79538206888">+7 953 820-68-88</a><a href="https://t.me/svyaz_ekb" target="_blank" rel="noreferrer">Telegram ↗</a></div>
+      <div className="compact-footer__contacts"><a href="tel:+79538206888">+7 953 820-68-88</a><a href="https://t.me/+fj_LwVohMl1jMDhi" target="_blank" rel="noreferrer">Telegram ↗</a><a href="https://max.ru/id6686173647_biz" target="_blank" rel="noreferrer">MAX ↗</a></div>
       <MobileDisclosure title="Документы и реквизиты">
         <div className="compact-footer__documents">
           <Link to="/legal">Реквизиты организации</Link><Link to="/reports">Отчёты</Link>
@@ -67,7 +67,8 @@ export function Footer() {
           <div className="footer-contacts">
             <a href="mailto:mechty.sudby@mail.ru"><Mail size={17} /><span>mechty.sudby@mail.ru</span></a>
             <a href="tel:+79538206888"><Phone size={17} /><span>+7 953 820-68-88</span></a>
-            <a href="https://t.me/svyaz_ekb" target="_blank" rel="noreferrer"><Send size={17} /><span>Telegram</span></a>
+            <a href="https://t.me/+fj_LwVohMl1jMDhi" target="_blank" rel="noreferrer"><Send size={17} /><span>Telegram</span></a>
+            <a href="https://max.ru/id6686173647_biz" target="_blank" rel="noreferrer"><ArrowUpRight size={17} /><span>MAX</span></a>
           </div>
         </div>
       </div>

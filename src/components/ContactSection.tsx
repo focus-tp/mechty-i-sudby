@@ -56,7 +56,8 @@ export function ContactSection({ compact = false }: { compact?: boolean }) {
             <p>Если у вас есть вопросы о тренингах, площадке «Связь», домах или вы хотите стать волонтёром — напишите нам удобным способом.</p>
             <div className="contact-quick-actions" aria-label="Быстрые способы связи">
               <a className="contact-quick-action" href="tel:+79538206888">Позвонить</a>
-              <a className="contact-quick-action" href="https://t.me/svyaz_ekb" target="_blank" rel="noreferrer">Telegram</a>
+              <a className="contact-quick-action" href="https://t.me/+fj_LwVohMl1jMDhi" target="_blank" rel="noreferrer">Telegram</a>
+              <a className="contact-quick-action" href="https://max.ru/id6686173647_biz" target="_blank" rel="noreferrer">MAX</a>
               <a className="contact-quick-action" href="mailto:mechty.sudby@mail.ru">Написать на почту</a>
             </div>
             <NewsletterSignup />

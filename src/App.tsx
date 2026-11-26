@@ -18,6 +18,7 @@ import { useDocumentTitle } from './hooks/useDocumentTitle';
 
 import { AboutSection } from './components/AboutSection';
 import { ContactSection } from './components/ContactSection';
+import { PartnersSection } from './components/PartnersSection';
 import { ImpactSection } from './components/ImpactSection';
 import { StoriesSection } from './components/StoriesSection';
 import { LegalPage } from './pages/LegalPage';
@@ -107,6 +108,7 @@ function HomePage() {
       <ProjectsSection />
       <AboutSection compact />
       <StoriesSection />
+      <PartnersSection />
       <ContactSection compact />
       <div className="mobile-more">
         <MobileDisclosure title="Летопись" hint="Встречи, события и жизнь сообщества" anchor="letopis"><LetopisSection /></MobileDisclosure>
@@ -124,6 +126,7 @@ function HomePage() {
       <StoriesSection />
       <ImpactSection />
       <DonateSection />
+      <PartnersSection />
       <ContactSection />
     </div>
   );
