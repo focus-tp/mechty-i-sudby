@@ -549,6 +549,40 @@ section.team {
 .family-story-ending a:hover { color: var(--story-coral); }
 .family-story-ending a:focus-visible { outline: 2px solid var(--story-purple); outline-offset: 3px; }
 
+.family-poem-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, 27%);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+.family-poem-lead figure { margin: 0; transform: rotate(1deg); }
+.family-poem-lead img { display: block; width: 100%; height: auto; }
+.family-poem-text {
+  width: min(100% - 2rem, 760px);
+  margin: 0 auto;
+  color: var(--story-ink);
+  font-family: 'Cormorant', Georgia, serif;
+  font-size: clamp(1.08rem, 1.7vw, 1.28rem);
+  line-height: 1.75;
+}
+.family-poem-text h2 {
+  margin: 0 0 2rem;
+  color: var(--story-purple);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  text-align: center;
+}
+.family-poem-stanza { margin: 0 0 2rem; text-align: center; }
+.family-poem-stanza span { display: block; }
+.family-poem-signature {
+  margin-top: 3rem;
+  color: var(--story-purple);
+  font-family: 'Cormorant', Georgia, serif;
+  font-size: 1.1rem;
+  font-style: italic;
+  text-align: right;
+}
+
 .stories-read-link {
   display: inline-flex;
   min-height: 44px;
@@ -636,6 +670,11 @@ section.team {
   .family-story-pullquote { padding-left: .8rem; font-size: clamp(1.5rem, 6.3vw, 1.9rem); }
   .family-story-cover-doodle { width: 5.7rem; }
   .family-story-cover-doodle img { filter: contrast(1.36) saturate(.62); }
+  .family-poem-lead { grid-template-columns: minmax(0, 1fr) 6.5rem; gap: .75rem; }
+  .family-poem-lead .family-story-pullquote { font-size: clamp(1.2rem, 5vw, 1.55rem); }
+  .family-poem-text { width: min(100% - 2rem, 760px); font-size: 1.08rem; line-height: 1.72; }
+  .family-poem-text h2 { margin-bottom: 1.5rem; }
+  .family-poem-stanza { margin-bottom: 1.5rem; }
   .family-story-body { padding-top: 1.3rem; }
   .family-story-prose p { font-size: 1.05rem; line-height: 1.7; }
   .family-story-prose__chapter { font-size: 1.8rem; }

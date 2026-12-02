@@ -31,6 +31,7 @@ const SvyazPage = lazy(() => import('./pages/SvyazPage').then(m => ({ default: m
 const CabinsPage = lazy(() => import('./pages/CabinsPage').then(m => ({ default: m.CabinsPage })));
 const TrainingPage = lazy(() => import('./pages/TrainingPage').then(m => ({ default: m.TrainingPage })));
 const FamilyStoryPage = lazy(() => import('./pages/FamilyStoryPage').then(m => ({ default: m.FamilyStoryPage })));
+const FamilyPoemPage = lazy(() => import('./pages/FamilyPoemPage').then(m => ({ default: m.FamilyPoemPage })));
 
 function ScrollToHash() {
   const location = useLocation();
@@ -226,6 +227,7 @@ export default function App() {
             <Route path="/training" element={<TrainingPage />} />
             <Route path="/team" element={<Navigate to="/#about" replace />} />
             <Route path="/stories/rozhdennye-serdtsem" element={<FamilyStoryPage />} />
+            <Route path="/stories/semya-evgenii" element={<FamilyPoemPage />} />
             <Route path="/privacy" element={<LegalPage kind="privacy" />} />
             <Route path="/terms" element={<LegalPage kind="terms" />} />
             <Route path="/consent" element={<LegalPage kind="consent" />} />
